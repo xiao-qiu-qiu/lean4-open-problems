@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="Lean 4 Formalized Mathematics" width="100%" />
+<img src="assets/banner_zh.svg" alt="Lean 4 公开数学问题" width="100%" />
 
 <br />
 
