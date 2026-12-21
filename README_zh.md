@@ -5,20 +5,20 @@
 <br />
 
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-3B82F6?style=for-the-badge)](https://github.com/leanprover/lean4/releases/tag/v4.36.0)
-[![Repositories](https://img.shields.io/badge/无条件形式化仓库-55-10B981?style=for-the-badge)](#完整目录全部-55-个无条件形式化仓库)
+[![Repositories](https://img.shields.io/badge/无条件形式化仓库-56-10B981?style=for-the-badge)](#完整目录全部-56-个无条件形式化仓库)
 [![Axioms](https://img.shields.io/badge/公理-propext_%7C_Classical.choice_%7C_Quot.sound-6366F1?style=for-the-badge)](#30-秒零依赖离线内核复验)
 [![Zero Sorry](https://img.shields.io/badge/Sorry-0-059669?style=for-the-badge)](#30-秒零依赖离线内核复验)
 [![License](https://img.shields.io/badge/License-Apache--2.0-64748B?style=for-the-badge)](LICENSE)
 
 <p>
-  <b>55 个经 Lean 4.36.0 机器内核无条件核验的独立数学仓库总索引</b>：涵盖解析数论、加性组合、极值与概率组合、几何刚性、球码、遍历论与调和分析领域的公开问题解答、显式反例与精确阈值。
+  <b>56 个经 Lean 4.36.0 机器内核无条件核验的独立数学仓库总索引</b>：涵盖解析数论、加性组合、极值与概率组合、几何刚性、球码、遍历论与调和分析领域的公开问题解答、显式反例与精确阈值。
 </p>
 
 <p>
   <a href="README.md"><b>English Portal (README.md)</b></a> ·
   <a href="#精选代表成果top-10"><b>Top 10 代表成果</b></a> ·
   <a href="#30-秒零依赖离线内核复验"><b>30 秒离线复验</b></a> ·
-  <a href="#完整目录全部-55-个无条件形式化仓库"><b>全部 55 仓目录</b></a> ·
+  <a href="#完整目录全部-56-个无条件形式化仓库"><b>全部 56 仓目录</b></a> ·
   <a href="#ai-贡献与学术规范声明"><b>AI 贡献声明</b></a>
 </p>
 
@@ -64,12 +64,12 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 
 ---
 
-## 完整目录（全部 55 个无条件形式化仓库）
+## 完整目录（全部 56 个无条件形式化仓库）
 
-> *五张表中的 55 个仓库均含基于 Lean 4.36.0 和锁定版 Mathlib（`fc4f59e5`）的无条件证明。`artin-sparse-pools-lean` 的短窗推论 `Artin.short_window` 还引用 `lsernau/grh-lean` 和 Goldbach 的 `GrhProgressionError`，并导出显式归约 `Artin.short_window_of_ap`。*
+> *五张表中的 56 个仓库均含基于 Lean 4.36.0 和锁定版 Mathlib（`fc4f59e5`）的无条件证明。`artin-sparse-pools-lean` 的短窗推论 `Artin.short_window` 还引用 `lsernau/grh-lean` 和 Goldbach 的 `GrhProgressionError`，并导出显式归约 `Artin.short_window_of_ap`。*
 
 <details open>
-<summary><b>1. 解析数论、筛法与素数间隙（15 仓）</b></summary>
+<summary><b>1. 解析数论、筛法与素数间隙（16 仓）</b></summary>
 
 | 仓库 | 内容简介 |
 |---|---|
@@ -88,6 +88,7 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 | [erdos-367-powerful-parts-lean](https://github.com/xiao-qiu-qiu/erdos-367-powerful-parts-lean) | Erdős 第 367 题。二次界恰到长度二、对数增益和全部偶数满度的端点加强。 [v1.0.0](https://github.com/xiao-qiu-qiu/erdos-367-powerful-parts-lean/releases/tag/v1.0.0) |
 | [reduced-residues-poisson-lean](https://github.com/xiao-qiu-qiu/reduced-residues-poisson-lean) | 任意区间长度和模数的 Poisson 总变差锐阶、收敛充要条件与方差比例判据。 [v1.0.0](https://github.com/xiao-qiu-qiu/reduced-residues-poisson-lean/releases/tag/v1.0.0) |
 | [chan-squarefull-variance-lean](https://github.com/xiao-qiu-qiu/chan-squarefull-variance-lean) | 无条件证明 Chan 平方满数短区间方差猜想 1，覆盖完整实数窗长范围。 [v1.0.0](https://github.com/xiao-qiu-qiu/chan-squarefull-variance-lean/releases/tag/v1.0.0) |
+| [squarefull-transition-lean](https://github.com/xiao-qiu-qiu/squarefull-transition-lean) | 平方满数二项居中的临界方差曲线，允许变窗与有界变差权，给出显式频率级数。 [v1.0.0](https://github.com/xiao-qiu-qiu/squarefull-transition-lean/releases/tag/v1.0.0) |
 
 </details>
 
