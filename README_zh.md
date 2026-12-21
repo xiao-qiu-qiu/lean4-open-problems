@@ -5,20 +5,20 @@
 <br />
 
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-3B82F6?style=for-the-badge)](https://github.com/leanprover/lean4/releases/tag/v4.36.0)
-[![Repositories](https://img.shields.io/badge/无条件形式化仓库-48-10B981?style=for-the-badge)](#完整目录全部-48-个无条件形式化仓库)
+[![Repositories](https://img.shields.io/badge/无条件形式化仓库-49-10B981?style=for-the-badge)](#完整目录全部-49-个无条件形式化仓库)
 [![Axioms](https://img.shields.io/badge/公理-propext_%7C_Classical.choice_%7C_Quot.sound-6366F1?style=for-the-badge)](#30-秒零依赖离线内核复验)
 [![Zero Sorry](https://img.shields.io/badge/Sorry-0-059669?style=for-the-badge)](#30-秒零依赖离线内核复验)
 [![License](https://img.shields.io/badge/License-Apache--2.0-64748B?style=for-the-badge)](LICENSE)
 
 <p>
-  <b>48 个经 Lean 4.36.0 机器内核无条件核验的独立数学仓库总索引</b>：涵盖解析数论、加性组合、极值与概率组合、几何刚性、球码、遍历论与调和分析领域的公开问题解答、显式反例与精确阈值。
+  <b>49 个经 Lean 4.36.0 机器内核无条件核验的独立数学仓库总索引</b>：涵盖解析数论、加性组合、极值与概率组合、几何刚性、球码、遍历论与调和分析领域的公开问题解答、显式反例与精确阈值。
 </p>
 
 <p>
   <a href="README.md"><b>English Portal (README.md)</b></a> ·
   <a href="#精选代表成果top-10"><b>Top 10 代表成果</b></a> ·
   <a href="#30-秒零依赖离线内核复验"><b>30 秒离线复验</b></a> ·
-  <a href="#完整目录全部-48-个无条件形式化仓库"><b>全部 48 仓目录</b></a> ·
+  <a href="#完整目录全部-49-个无条件形式化仓库"><b>全部 49 仓目录</b></a> ·
   <a href="#ai-贡献与学术规范声明"><b>AI 贡献声明</b></a>
 </p>
 
@@ -64,12 +64,12 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 
 ---
 
-## 完整目录（全部 48 个无条件形式化仓库）
+## 完整目录（全部 49 个无条件形式化仓库）
 
-> *以下 48 个仓库全部在锁定版本 Lean 4.36.0 + 纯 Mathlib（`fc4f59e5`）下无条件验证通过；唯一注明外部依赖的是 `artin-sparse-pools-lean` v2.0.0（其中主定理 `Artin.sparse_pools` 为纯 Mathlib，新增短窗推论 `Artin.short_window` 复用了社区 `lsernau/grh-lean` 与 Goldbach `GrhProgressionError`，并同步导出显式条件归约 `Artin.short_window_of_ap`）。*
+> *五张表中的 49 个仓库均含基于 Lean 4.36.0 和锁定版 Mathlib（`fc4f59e5`）的无条件证明。`artin-sparse-pools-lean` 的短窗推论 `Artin.short_window` 还引用 `lsernau/grh-lean` 和 Goldbach 的 `GrhProgressionError`，并导出显式归约 `Artin.short_window_of_ap`。*
 
 <details open>
-<summary><b>1. 解析数论、筛法与素数间隙（10 仓）</b></summary>
+<summary><b>1. 解析数论、筛法与素数间隙（11 仓）</b></summary>
 
 | 仓库 | 内容简介 |
 |---|---|
@@ -83,6 +83,7 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 | [dimension-four-sieve-lean](https://github.com/xiao-qiu-qiu/dimension-four-sieve-lean) | 四维下界筛限严格低于 $8.391$ 及域一致四次数域理想间隙界 |
 | [large-dim-sieve-lean](https://github.com/xiao-qiu-qiu/large-dim-sieve-lean) | 大维单侧无权余项下界筛推至 $2\kappa + O(1/\kappa)$ |
 | [ostmann-windows-lean](https://github.com/xiao-qiu-qiu/ostmann-windows-lean) | 有限窗 Ostmann 素数加性不可分解性的定量对称差下界 |
+| [erdos-460-greedy-lean](https://github.com/xiao-qiu-qiu/erdos-460-greedy-lean) | Erdős 第 460 题。两版第（二）问均否定。共同上下振、前缀损失的锐界和全区间同时无界的损失。 [v1.0.0](https://github.com/xiao-qiu-qiu/erdos-460-greedy-lean/releases/tag/v1.0.0) |
 
 </details>
 
@@ -180,7 +181,7 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 
 ## AI 贡献与学术规范声明
 
-本仓库群由**人机协作**完成，并对 AI 贡献保持完全透明：
+本仓库群由**人机协作**完成。下列分工涵盖历次研究工作，各题的具体贡献、上游结果和复验范围见对应仓库。
 
 - **核心数学证明与 Lean 4 形式化**：**主要由 AI 系统完成**（`GPT-6.3-Astra`，经由 Dots 与 Codex），基于锁定版 Lean 4.36.0 与 Mathlib。
 - **独立审计、验算包工程与文档维护**：由 **Gemini 4 Neon**（经由 Antigravity）协助完成反作弊审计、无二进制跨平台验算包封装、论文编译、中英双语文档与总索引整理。
