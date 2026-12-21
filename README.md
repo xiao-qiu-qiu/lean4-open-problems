@@ -5,20 +5,20 @@
 <br />
 
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-3B82F6?style=for-the-badge)](https://github.com/leanprover/lean4/releases/tag/v4.36.0)
-[![Repositories](https://img.shields.io/badge/Unconditional_Proofs-51-10B981?style=for-the-badge)](#full-catalog-51-unconditional-formalizations)
+[![Repositories](https://img.shields.io/badge/Unconditional_Proofs-52-10B981?style=for-the-badge)](#full-catalog-52-unconditional-formalizations)
 [![Axioms](https://img.shields.io/badge/Axioms-propext_%7C_Classical.choice_%7C_Quot.sound-6366F1?style=for-the-badge)](#30-second-offline-kernel-verification)
 [![Zero Sorry](https://img.shields.io/badge/Sorry-0-059669?style=for-the-badge)](#30-second-offline-kernel-verification)
 [![License](https://img.shields.io/badge/License-Apache--2.0-64748B?style=for-the-badge)](LICENSE)
 
 <p>
-  <b>A curated portal of 51 machine-verified Lean 4.36.0 repositories</b> settling, refuting, or sharpening open problems and conjectures across analytic number theory, combinatorics, geometry, ergodic theory, and harmonic analysis.
+  <b>A curated portal of 52 machine-verified Lean 4.36.0 repositories</b> settling, refuting, or sharpening open problems and conjectures across analytic number theory, combinatorics, geometry, ergodic theory, and harmonic analysis.
 </p>
 
 <p>
   <a href="README_zh.md"><b>中文总览 (README_zh.md)</b></a> ·
   <a href="#featured-highlights-top-10"><b>Featured Highlights</b></a> ·
   <a href="#30-second-offline-kernel-verification"><b>30-Second Offline Replay</b></a> ·
-  <a href="#full-catalog-51-unconditional-formalizations"><b>Full Catalog (51)</b></a> ·
+  <a href="#full-catalog-52-unconditional-formalizations"><b>Full Catalog (52)</b></a> ·
   <a href="#ai-contribution--academic-integrity-statement"><b>AI Contribution</b></a>
 </p>
 
@@ -64,9 +64,9 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 
 ---
 
-## Full Catalog (51 Unconditional Formalizations)
+## Full Catalog (52 Unconditional Formalizations)
 
-> *All 51 repositories in the five tables have a Lean 4.36.0 proof over locked Mathlib (`fc4f59e5`). In `artin-sparse-pools-lean`, `Artin.short_window` also uses `lsernau/grh-lean` and Goldbach's `GrhProgressionError`. The release includes the explicit reduction `Artin.short_window_of_ap`.*
+> *All 52 repositories in the five tables have a Lean 4.36.0 proof over locked Mathlib (`fc4f59e5`). In `artin-sparse-pools-lean`, `Artin.short_window` also uses `lsernau/grh-lean` and Goldbach's `GrhProgressionError`. The release includes the explicit reduction `Artin.short_window_of_ap`.*
 
 <details open>
 <summary><b>1. Analytic Number Theory, Sieves & Prime Gaps (12 repositories)</b></summary>
@@ -144,7 +144,7 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 </details>
 
 <details>
-<summary><b>5. Diophantine Problems, Pair Correlations & Number-Field Lattices (8 repositories)</b></summary>
+<summary><b>5. Diophantine Problems, Pair Correlations & Number-Field Lattices (9 repositories)</b></summary>
 
 | Repository | Summary |
 |---|---|
@@ -156,6 +156,7 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 | [poisson-pair-correlations-lean](https://github.com/xiao-qiu-qiu/poisson-pair-correlations-lean) | High-dimensional metric Poisson pair correlations ($C>1$ threshold, $C=1$ counterexample, near-diagonal $A=2$ phase transition) |
 | [number-field-moats-lean](https://github.com/xiao-qiu-qiu/number-field-moats-lean) | Uniform connected-component bounds for bounded-step walks on full Minkowski lattices of arbitrary number fields |
 | [square-progression-roles-lean](https://github.com/xiao-qiu-qiu/square-progression-roles-lean) | One square in all three positions of primitive progressions, pairwise gap gcd 24 and sharp exponent 7/8. [v1.0.0](https://github.com/xiao-qiu-qiu/square-progression-roles-lean/releases/tag/v1.0.0) |
+| [ordered-square-gaps-lean](https://github.com/xiao-qiu-qiu/ordered-square-gaps-lean) | Sharp leading and second coefficients for the third and fourth smallest primitive square-progression differences. Bounds at ranks five and eight. [v1.0.0](https://github.com/xiao-qiu-qiu/ordered-square-gaps-lean/releases/tag/v1.0.0) |
 
 </details>
 
