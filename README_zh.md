@@ -5,20 +5,20 @@
 <br />
 
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-3B82F6?style=for-the-badge)](https://github.com/leanprover/lean4/releases/tag/v4.36.0)
-[![Repositories](https://img.shields.io/badge/无条件形式化仓库-50-10B981?style=for-the-badge)](#完整目录全部-50-个无条件形式化仓库)
+[![Repositories](https://img.shields.io/badge/无条件形式化仓库-51-10B981?style=for-the-badge)](#完整目录全部-51-个无条件形式化仓库)
 [![Axioms](https://img.shields.io/badge/公理-propext_%7C_Classical.choice_%7C_Quot.sound-6366F1?style=for-the-badge)](#30-秒零依赖离线内核复验)
 [![Zero Sorry](https://img.shields.io/badge/Sorry-0-059669?style=for-the-badge)](#30-秒零依赖离线内核复验)
 [![License](https://img.shields.io/badge/License-Apache--2.0-64748B?style=for-the-badge)](LICENSE)
 
 <p>
-  <b>50 个经 Lean 4.36.0 机器内核无条件核验的独立数学仓库总索引</b>：涵盖解析数论、加性组合、极值与概率组合、几何刚性、球码、遍历论与调和分析领域的公开问题解答、显式反例与精确阈值。
+  <b>51 个经 Lean 4.36.0 机器内核无条件核验的独立数学仓库总索引</b>：涵盖解析数论、加性组合、极值与概率组合、几何刚性、球码、遍历论与调和分析领域的公开问题解答、显式反例与精确阈值。
 </p>
 
 <p>
   <a href="README.md"><b>English Portal (README.md)</b></a> ·
   <a href="#精选代表成果top-10"><b>Top 10 代表成果</b></a> ·
   <a href="#30-秒零依赖离线内核复验"><b>30 秒离线复验</b></a> ·
-  <a href="#完整目录全部-50-个无条件形式化仓库"><b>全部 50 仓目录</b></a> ·
+  <a href="#完整目录全部-51-个无条件形式化仓库"><b>全部 51 仓目录</b></a> ·
   <a href="#ai-贡献与学术规范声明"><b>AI 贡献声明</b></a>
 </p>
 
@@ -64,9 +64,9 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 
 ---
 
-## 完整目录（全部 50 个无条件形式化仓库）
+## 完整目录（全部 51 个无条件形式化仓库）
 
-> *五张表中的 50 个仓库均含基于 Lean 4.36.0 和锁定版 Mathlib（`fc4f59e5`）的无条件证明。`artin-sparse-pools-lean` 的短窗推论 `Artin.short_window` 还引用 `lsernau/grh-lean` 和 Goldbach 的 `GrhProgressionError`，并导出显式归约 `Artin.short_window_of_ap`。*
+> *五张表中的 51 个仓库均含基于 Lean 4.36.0 和锁定版 Mathlib（`fc4f59e5`）的无条件证明。`artin-sparse-pools-lean` 的短窗推论 `Artin.short_window` 还引用 `lsernau/grh-lean` 和 Goldbach 的 `GrhProgressionError`，并导出显式归约 `Artin.short_window_of_ap`。*
 
 <details open>
 <summary><b>1. 解析数论、筛法与素数间隙（12 仓）</b></summary>
@@ -144,7 +144,7 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 </details>
 
 <details>
-<summary><b>5. 丢番图逼近、配对相关与数域格（7 仓）</b></summary>
+<summary><b>5. 丢番图问题、配对相关与数域格（8 仓）</b></summary>
 
 | 仓库 | 内容简介 |
 |---|---|
@@ -155,6 +155,7 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 | [poisson-sharp-mppc-lean](https://github.com/xiao-qiu-qiu/poisson-sharp-mppc-lean) | 一维度量 Poisson 配对相关的锐 $C>1$ 对数幂阈值 |
 | [poisson-pair-correlations-lean](https://github.com/xiao-qiu-qiu/poisson-pair-correlations-lean) | 高维度量 Poisson 配对相关（$C>1$ 充分、$C=1$ 反例、近对角 $A=2$ 精确相变） |
 | [number-field-moats-lean](https://github.com/xiao-qiu-qiu/number-field-moats-lean) | 任意数域全 Minkowski 格上的有界步长连通分量一致上界 |
+| [square-progression-roles-lean](https://github.com/xiao-qiu-qiu/square-progression-roles-lean) | 同一平方数分居三条本原等差列的首、中、末项，三组公差的两两最大公因数均为 24，最优指数为 7/8。 [v1.0.0](https://github.com/xiao-qiu-qiu/square-progression-roles-lean/releases/tag/v1.0.0) |
 
 </details>
 
