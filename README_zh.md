@@ -5,20 +5,20 @@
 <br />
 
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-3B82F6?style=for-the-badge)](https://github.com/leanprover/lean4/releases/tag/v4.36.0)
-[![Repositories](https://img.shields.io/badge/无条件形式化仓库-52-10B981?style=for-the-badge)](#完整目录全部-52-个无条件形式化仓库)
+[![Repositories](https://img.shields.io/badge/无条件形式化仓库-54-10B981?style=for-the-badge)](#完整目录全部-54-个无条件形式化仓库)
 [![Axioms](https://img.shields.io/badge/公理-propext_%7C_Classical.choice_%7C_Quot.sound-6366F1?style=for-the-badge)](#30-秒零依赖离线内核复验)
 [![Zero Sorry](https://img.shields.io/badge/Sorry-0-059669?style=for-the-badge)](#30-秒零依赖离线内核复验)
 [![License](https://img.shields.io/badge/License-Apache--2.0-64748B?style=for-the-badge)](LICENSE)
 
 <p>
-  <b>52 个经 Lean 4.36.0 机器内核无条件核验的独立数学仓库总索引</b>：涵盖解析数论、加性组合、极值与概率组合、几何刚性、球码、遍历论与调和分析领域的公开问题解答、显式反例与精确阈值。
+  <b>54 个经 Lean 4.36.0 机器内核无条件核验的独立数学仓库总索引</b>：涵盖解析数论、加性组合、极值与概率组合、几何刚性、球码、遍历论与调和分析领域的公开问题解答、显式反例与精确阈值。
 </p>
 
 <p>
   <a href="README.md"><b>English Portal (README.md)</b></a> ·
   <a href="#精选代表成果top-10"><b>Top 10 代表成果</b></a> ·
   <a href="#30-秒零依赖离线内核复验"><b>30 秒离线复验</b></a> ·
-  <a href="#完整目录全部-52-个无条件形式化仓库"><b>全部 52 仓目录</b></a> ·
+  <a href="#完整目录全部-54-个无条件形式化仓库"><b>全部 54 仓目录</b></a> ·
   <a href="#ai-贡献与学术规范声明"><b>AI 贡献声明</b></a>
 </p>
 
@@ -64,12 +64,12 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 
 ---
 
-## 完整目录（全部 52 个无条件形式化仓库）
+## 完整目录（全部 54 个无条件形式化仓库）
 
-> *五张表中的 52 个仓库均含基于 Lean 4.36.0 和锁定版 Mathlib（`fc4f59e5`）的无条件证明。`artin-sparse-pools-lean` 的短窗推论 `Artin.short_window` 还引用 `lsernau/grh-lean` 和 Goldbach 的 `GrhProgressionError`，并导出显式归约 `Artin.short_window_of_ap`。*
+> *五张表中的 54 个仓库均含基于 Lean 4.36.0 和锁定版 Mathlib（`fc4f59e5`）的无条件证明。`artin-sparse-pools-lean` 的短窗推论 `Artin.short_window` 还引用 `lsernau/grh-lean` 和 Goldbach 的 `GrhProgressionError`，并导出显式归约 `Artin.short_window_of_ap`。*
 
 <details open>
-<summary><b>1. 解析数论、筛法与素数间隙（12 仓）</b></summary>
+<summary><b>1. 解析数论、筛法与素数间隙（14 仓）</b></summary>
 
 | 仓库 | 内容简介 |
 |---|---|
@@ -85,6 +85,8 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 | [ostmann-windows-lean](https://github.com/xiao-qiu-qiu/ostmann-windows-lean) | 有限窗 Ostmann 素数加性不可分解性的定量对称差下界 |
 | [erdos-460-greedy-lean](https://github.com/xiao-qiu-qiu/erdos-460-greedy-lean) | Erdős 第 460 题。两版第（二）问均否定。共同上下振、前缀损失的锐界和全区间同时无界的损失。 [v1.0.0](https://github.com/xiao-qiu-qiu/erdos-460-greedy-lean/releases/tag/v1.0.0) |
 | [erdos-950-prime-peaks-lean](https://github.com/xiao-qiu-qiu/erdos-950-prime-peaks-lean) | Erdős 第 950 题。正比例同时高峰、上极限至少为 2、从连续读数恢复二次长度的素数构型。 [v1.0.0](https://github.com/xiao-qiu-qiu/erdos-950-prime-peaks-lean/releases/tag/v1.0.0) |
+| [erdos-367-powerful-parts-lean](https://github.com/xiao-qiu-qiu/erdos-367-powerful-parts-lean) | Erdős 第 367 题。二次界恰到长度二、对数增益和全部偶数满度的端点加强。 [v1.0.0](https://github.com/xiao-qiu-qiu/erdos-367-powerful-parts-lean/releases/tag/v1.0.0) |
+| [reduced-residues-poisson-lean](https://github.com/xiao-qiu-qiu/reduced-residues-poisson-lean) | 任意区间长度和模数的 Poisson 总变差锐阶、收敛充要条件与方差比例判据。 [v1.0.0](https://github.com/xiao-qiu-qiu/reduced-residues-poisson-lean/releases/tag/v1.0.0) |
 
 </details>
 
