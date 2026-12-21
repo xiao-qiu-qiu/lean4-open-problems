@@ -5,20 +5,20 @@
 <br />
 
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-3B82F6?style=for-the-badge)](https://github.com/leanprover/lean4/releases/tag/v4.36.0)
-[![Repositories](https://img.shields.io/badge/Unconditional_Proofs-56-10B981?style=for-the-badge)](#full-catalog-56-unconditional-formalizations)
+[![Repositories](https://img.shields.io/badge/Unconditional_Proofs-57-10B981?style=for-the-badge)](#full-catalog-57-unconditional-formalizations)
 [![Axioms](https://img.shields.io/badge/Axioms-propext_%7C_Classical.choice_%7C_Quot.sound-6366F1?style=for-the-badge)](#30-second-offline-kernel-verification)
 [![Zero Sorry](https://img.shields.io/badge/Sorry-0-059669?style=for-the-badge)](#30-second-offline-kernel-verification)
 [![License](https://img.shields.io/badge/License-Apache--2.0-64748B?style=for-the-badge)](LICENSE)
 
 <p>
-  <b>A curated portal of 56 machine-verified Lean 4.36.0 repositories</b> settling, refuting, or sharpening open problems and conjectures across analytic number theory, combinatorics, geometry, ergodic theory, and harmonic analysis.
+  <b>A curated portal of 57 machine-verified Lean 4.36.0 repositories</b> settling, refuting, or sharpening open problems and conjectures across analytic number theory, combinatorics, geometry, ergodic theory, and harmonic analysis.
 </p>
 
 <p>
   <a href="README_zh.md"><b>中文总览 (README_zh.md)</b></a> ·
   <a href="#featured-highlights-top-10"><b>Featured Highlights</b></a> ·
   <a href="#30-second-offline-kernel-verification"><b>30-Second Offline Replay</b></a> ·
-  <a href="#full-catalog-56-unconditional-formalizations"><b>Full Catalog (56)</b></a> ·
+  <a href="#full-catalog-57-unconditional-formalizations"><b>Full Catalog (57)</b></a> ·
   <a href="#ai-contribution--academic-integrity-statement"><b>AI Contribution</b></a>
 </p>
 
@@ -64,12 +64,12 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 
 ---
 
-## Full Catalog (56 Unconditional Formalizations)
+## Full Catalog (57 Unconditional Formalizations)
 
-> *All 56 repositories in the five tables have a Lean 4.36.0 proof over locked Mathlib (`fc4f59e5`). In `artin-sparse-pools-lean`, `Artin.short_window` also uses `lsernau/grh-lean` and Goldbach's `GrhProgressionError`. The release includes the explicit reduction `Artin.short_window_of_ap`.*
+> *All 57 repositories in the five tables have a Lean 4.36.0 proof over locked Mathlib (`fc4f59e5`). In `artin-sparse-pools-lean`, `Artin.short_window` also uses `lsernau/grh-lean` and Goldbach's `GrhProgressionError`. The release includes the explicit reduction `Artin.short_window_of_ap`.*
 
 <details open>
-<summary><b>1. Analytic Number Theory, Sieves & Prime Gaps (16 repositories)</b></summary>
+<summary><b>1. Analytic Number Theory, Sieves & Prime Gaps (17 repositories)</b></summary>
 
 | Repository | Summary |
 |---|---|
@@ -89,6 +89,7 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 | [reduced-residues-poisson-lean](https://github.com/xiao-qiu-qiu/reduced-residues-poisson-lean) | Two-sided Poisson error for every interval length and modulus. Exact criteria for convergence and for a positive variance-to-mean ratio. [v1.0.0](https://github.com/xiao-qiu-qiu/reduced-residues-poisson-lean/releases/tag/v1.0.0) |
 | [chan-squarefull-variance-lean](https://github.com/xiao-qiu-qiu/chan-squarefull-variance-lean) | Chan’s first conjecture on squarefull variance, unconditionally for the full range of real windows. [v1.0.0](https://github.com/xiao-qiu-qiu/chan-squarefull-variance-lean/releases/tag/v1.0.0) |
 | [squarefull-transition-lean](https://github.com/xiao-qiu-qiu/squarefull-transition-lean) | Squarefull variance at the transition scale, with a two-term centering, moving windows and an explicit frequency series. [v1.0.0](https://github.com/xiao-qiu-qiu/squarefull-transition-lean/releases/tag/v1.0.0) |
+| [cubefull-variance-lean](https://github.com/xiao-qiu-qiu/cubefull-variance-lean) | For continuous cube-root sampling with fixed BV weights and $T,H\to\infty$, two-term centered moment limits for $H\le T^{7/16-\varepsilon}$ ($\varepsilon>0$ fixed) and a one-term centered mean-square law for $H/T^{2/5}\to v\in[0,\infty)$. [v1.0.0](https://github.com/xiao-qiu-qiu/cubefull-variance-lean/releases/tag/v1.0.0) |
 
 </details>
 
