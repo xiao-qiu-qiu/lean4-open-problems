@@ -5,20 +5,20 @@
 <br />
 
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-3B82F6?style=for-the-badge)](https://github.com/leanprover/lean4/releases/tag/v4.36.0)
-[![Repositories](https://img.shields.io/badge/Unconditional_Proofs-49-10B981?style=for-the-badge)](#full-catalog-49-unconditional-formalizations)
+[![Repositories](https://img.shields.io/badge/Unconditional_Proofs-50-10B981?style=for-the-badge)](#full-catalog-50-unconditional-formalizations)
 [![Axioms](https://img.shields.io/badge/Axioms-propext_%7C_Classical.choice_%7C_Quot.sound-6366F1?style=for-the-badge)](#30-second-offline-kernel-verification)
 [![Zero Sorry](https://img.shields.io/badge/Sorry-0-059669?style=for-the-badge)](#30-second-offline-kernel-verification)
 [![License](https://img.shields.io/badge/License-Apache--2.0-64748B?style=for-the-badge)](LICENSE)
 
 <p>
-  <b>A curated portal of 49 machine-verified Lean 4.36.0 repositories</b> settling, refuting, or sharpening open problems and conjectures across analytic number theory, combinatorics, geometry, ergodic theory, and harmonic analysis.
+  <b>A curated portal of 50 machine-verified Lean 4.36.0 repositories</b> settling, refuting, or sharpening open problems and conjectures across analytic number theory, combinatorics, geometry, ergodic theory, and harmonic analysis.
 </p>
 
 <p>
   <a href="README_zh.md"><b>中文总览 (README_zh.md)</b></a> ·
   <a href="#featured-highlights-top-10"><b>Featured Highlights</b></a> ·
   <a href="#30-second-offline-kernel-verification"><b>30-Second Offline Replay</b></a> ·
-  <a href="#full-catalog-49-unconditional-formalizations"><b>Full Catalog (49)</b></a> ·
+  <a href="#full-catalog-50-unconditional-formalizations"><b>Full Catalog (50)</b></a> ·
   <a href="#ai-contribution--academic-integrity-statement"><b>AI Contribution</b></a>
 </p>
 
@@ -64,12 +64,12 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 
 ---
 
-## Full Catalog (49 Unconditional Formalizations)
+## Full Catalog (50 Unconditional Formalizations)
 
-> *All 49 repositories in the five tables have a Lean 4.36.0 proof over locked Mathlib (`fc4f59e5`). In `artin-sparse-pools-lean`, `Artin.short_window` also uses `lsernau/grh-lean` and Goldbach's `GrhProgressionError`. The release includes the explicit reduction `Artin.short_window_of_ap`.*
+> *All 50 repositories in the five tables have a Lean 4.36.0 proof over locked Mathlib (`fc4f59e5`). In `artin-sparse-pools-lean`, `Artin.short_window` also uses `lsernau/grh-lean` and Goldbach's `GrhProgressionError`. The release includes the explicit reduction `Artin.short_window_of_ap`.*
 
 <details open>
-<summary><b>1. Analytic Number Theory, Sieves & Prime Gaps (11 repositories)</b></summary>
+<summary><b>1. Analytic Number Theory, Sieves & Prime Gaps (12 repositories)</b></summary>
 
 | Repository | Summary |
 |---|---|
@@ -84,6 +84,7 @@ python -I -B verify/replay.py --bin /path/to/lean-4.36.0/bin
 | [large-dim-sieve-lean](https://github.com/xiao-qiu-qiu/large-dim-sieve-lean) | Large-dimension lower sieve at level $2\kappa + O(1/\kappa)$ under one-sided upper dimension and unweighted remainder $R_1$ |
 | [ostmann-windows-lean](https://github.com/xiao-qiu-qiu/ostmann-windows-lean) | Quantitative finite-window discrepancy lower bounds for sumsets $A+B$ near the primes |
 | [erdos-460-greedy-lean](https://github.com/xiao-qiu-qiu/erdos-460-greedy-lean) | Erdős #460. Part (ii) is false for both scans. Simultaneous oscillation, sharp prefix losses and a common unbounded loss on full intervals. [v1.0.0](https://github.com/xiao-qiu-qiu/erdos-460-greedy-lean/releases/tag/v1.0.0) |
+| [erdos-950-prime-peaks-lean](https://github.com/xiao-qiu-qiu/erdos-950-prime-peaks-lean) | Erdős #950. Proportional simultaneous peaks, limsup at least 2 and prime-pattern recovery over a quadratic range. [v1.0.0](https://github.com/xiao-qiu-qiu/erdos-950-prime-peaks-lean/releases/tag/v1.0.0) |
 
 </details>
 
